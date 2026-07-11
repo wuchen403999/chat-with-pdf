@@ -1,0 +1,9 @@
+﻿.env
+__pycache__/
+*.pyc
+*.pyo
+chroma_db/
+uploads/*.pdf
+*.exe
+*.obj
+*.o
